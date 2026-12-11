@@ -1,0 +1,552 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #18222f;
+  background: #ffffff;
+  line-height: 1.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.header {
+  background: #102033;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  height: 30px;
+  display: block;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.recherche {
+  display: flex;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  flex: 1;
+  max-width: 340px;
+}
+
+.recherche input,
+.recherche button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  padding: 8px 12px;
+}
+
+.recherche input {
+  width: 100%;
+  outline: none;
+}
+
+.recherche input::placeholder {
+  color: #ffffff;
+}
+
+.boutons-header {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-connexion,
+.btn-inscription {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: #102033;
+}
+
+.btn-connexion {
+  background: #ffffff;
+}
+
+.btn-inscription {
+  background: linear-gradient(90deg, #7cd992, #6ec3e8);
+}
+
+.hero {
+  position: relative;
+  background: url("../../image/bg-header.png") center / cover no-repeat;
+  text-align: center;
+  padding: 110px 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(60, 195, 115, 0.85), rgba(45, 165, 220, 0.85));
+}
+
+.hero .container {
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #102033;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #102033;
+  margin-bottom: 18px;
+}
+
+.btn-hero {
+  display: inline-block;
+  background: #ffffff;
+  color: #102033;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 6px;
+}
+
+
+.formations {
+  padding: 56px 0;
+}
+
+.formations h2 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #102033;
+  margin-bottom: 28px;
+}
+
+.grille-cartes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.carte {
+  flex: 1;
+  min-width: 220px;
+}
+
+.carte-img {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.carte-img img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  display: block;
+}
+
+.prix {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  background: #102033;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+
+.ancien-prix {
+  font-size: 0.62rem;
+  font-weight: 400;
+  text-decoration: line-through;
+  opacity: 0.8;
+  margin-left: 4px;
+}
+
+.carte-texte h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #102033;
+  margin-bottom: 4px;
+}
+
+.formateur {
+  font-size: 0.78rem;
+  margin-bottom: 4px;
+}
+
+.etoiles {
+  font-size: 1.15rem;
+  color: #f5b400;
+  margin-bottom: 6px;
+}
+
+.carte-texte p:last-child {
+  font-size: 0.82rem;
+  color: #334155;
+}
+
+.zone-bouton {
+  text-align: center;
+  margin-top: 36px;
+}
+
+.btn-voir-plus {
+  display: inline-block;
+  background: #102033;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+
+#recentes {
+  background: #102033;
+  color: #ffffff;
+}
+
+#recentes h2,
+#recentes h3 {
+  color: #ffffff;
+}
+
+#recentes .carte-texte p:last-child {
+  color: #cbd5e1;
+}
+
+#recentes .prix,
+#recentes .btn-voir-plus {
+  background: #ffffff;
+  color: #102033;
+}
+
+.avis {
+  padding: 62px 0;
+}
+
+.avis h2 {
+  text-align: center;
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #102033;
+  margin-bottom: 40px;
+}
+
+.grille-avis {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.carte-avis {
+  flex: 1;
+  min-width: 280px;
+}
+
+.carte-avis img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.carte-avis h3 {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #102033;
+}
+
+.carte-avis p:last-child {
+  font-size: 0.88rem;
+  color: #334155;
+}
+
+
+.avantages {
+  padding: 52px 0;
+  background: #f4f5f6;
+}
+
+.creer {
+  padding: 52px 0;
+  background: #54d17c;
+}
+
+.avantages h2,
+.creer h2 {
+  font-size: 1.65rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #102033;
+  margin-bottom: 20px;
+}
+
+.bloc-deux-colonnes {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.colonne-image,
+.colonne-texte {
+  flex: 1;
+  min-width: 280px;
+}
+
+.colonne-image img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.liste-icones {
+  list-style: none;
+}
+
+.liste-icones li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.avantages .liste-icones i {
+  color: #5bc687;
+  margin-top: 3px;
+}
+
+.creer .liste-icones i {
+  color: #ffffff;
+  margin-top: 3px;
+}
+
+/* À propos */
+.a-propos {
+  display: flex;
+  flex-wrap: wrap;
+  background: #f4f4f2;
+}
+
+.a-propos-texte {
+  flex: 1;
+  min-width: 300px;
+  padding: 64px 6% 64px 8%;
+}
+
+.a-propos-texte h2 {
+  font-size: 1.7rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #102033;
+  margin-bottom: 20px;
+}
+
+.a-propos-texte p {
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+  max-width: 540px;
+}
+
+.a-propos-logo {
+  flex: 1;
+  min-width: 300px;
+  background: #102033;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+
+.a-propos-logo img {
+  width: 260px;
+  max-width: 100%;
+}
+
+.contact {
+  padding: 72px 0 48px;
+  border-bottom: 14px solid #78d694;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: #102033;
+  padding-bottom: 14px;
+  margin: 0 auto 40px;
+  max-width: 420px;
+  border-bottom: 1px solid #78d694;
+}
+
+.formulaire-contact {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.formulaire-contact input[type="text"],
+.formulaire-contact input[type="email"] {
+  width: 47%;
+  background: #18222f;
+  color: #ffffff;
+  border: none;
+  padding: 16px 18px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+}
+
+.formulaire-contact textarea {
+  width: 100%;
+  min-height: 175px;
+  background: #18222f;
+  color: #ffffff;
+  border: none;
+  padding: 16px 18px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  margin-bottom: 32px;
+}
+
+.formulaire-contact input::placeholder,
+.formulaire-contact textarea::placeholder {
+  color: #cbd5e1;
+}
+
+.formulaire-contact button {
+  margin: 0 auto;
+  background: #78d694;
+  color: #102033;
+  border: none;
+  border-radius: 6px;
+  padding: 13px 72px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer {
+  background: #102033;
+  color: #ffffff;
+  padding: 64px 0 32px;
+}
+
+.footer-haut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.footer .logo img {
+  width: 190px;
+  height: auto;
+}
+
+.footer h3 {
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer li {
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.footer a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #78d694;
+}
+
+.coordonnees-liste li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-boutons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-boutons a {
+  text-align: center;
+  color: #102033;
+}
+
+.footer-bas {
+  margin-top: 44px;
+  padding-top: 20px;
+  border-top: 1px solid #54d17c;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.82rem;
+}
+
+.reseaux {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.reseaux a {
+  color: #ffffff;
+  font-size: 1.05rem;
+}
+
+
+
+
+
+
+
+
